@@ -263,3 +263,5 @@ HTML per Gatti salta molti dettagli che non sono importanti per iniziare (i gatt
 <hr>
 
 *HTML per Gatti è un progetto indipendente di fan, scritto per l'universo di [JavaScript for Cats](https://github.com/max-mapper/javascript-for-cats) di [@maxogden](http://twitter.com/maxogden), con affetto e senza alcuna affiliazione ufficiale. Contributi e correzioni sono benvenuti su [GitHub](https://github.com/lucanenni/html-for-cats-it).*
+
+*Nota di manutenzione (14/08/2026): aggiornate le dipendenze di build (`marked`, `mustache`) per correggere vulnerabilità di sicurezza note (ReDoS in `marked`, XSS in `mustache`); adeguato `render.js` alla nuova API di `marked`. Nessuna modifica al contenuto del tutorial.*
